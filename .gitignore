@@ -1,0 +1,25 @@
+# Misc
+*.swp
+*.iml
+*.ipr
+*.iws
+.DS_Store
+.melos_tool/
+
+# Flutter/Pub
+.dart_tool/
+.packages
+build/
+.pub-cache/
+.pub/
+flutter_*.png
+.generated/
+
+# IntelliJ related
+.idea/
+
+# VS Code related
+.vscode/
+
+# Mac related
+**/.DS_Store
